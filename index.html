@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watchpay</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <main>
+        <div id="top-bar">
+            <div id="logo-container">
+                <img src="assets/images/logo.svg" alt="", class="logo margin-gap">
+                <p id="name">WATCHPAY</p>
+            </div>
+            <div id=profile-container>
+                <button id="profile-button">
+                    <img src="assets\images\pic.png" alt="" id="img_pic">
+                    Carlos Drummond
+                    <img src="assets\images\seta_menu.png" alt="" class="icon">
+                </button>
+            </div>
+        </div>
+            <nav id="nav-container">
+                <div class="gap-container-nav">
+                    <ul class="margin-gap ul-nav">
+                        <li class="menu">
+                            <button class="nav-button">Menu Inicial</button>
+                        </li>
+                        <li class="menu">
+                            <button class="nav-button">Transações</button>
+                        </li>
+                        <li class="menu">
+                            <button class="nav-button">Relatórios</button>
+                        </li>
+                        <li class="menu">
+                            <button class="nav-button">Contas</button>
+                        </li>
+                        <li class="menu">
+                            <button class="nav-button">Lista de Desejos</button>
+                        </li>
+                    </ul>
+                </div>
+                <div class="gap-container-nav">
+                    <button id="calendar-button">
+                        Outubro
+                        2025
+                        <img src="assets\images\angulo-pequeno-para-baixo.png" alt="">
+                    </button>
+                </div>
+    </nav>
+        <div id="dashboard">
+            <h2 class="margin-gap">Dashboard</h2>
+            <div id="data">
+                <div id="data-account">               
+                    <div class="sub-container margin-gap box-shadow">
+                        <div>
+                            <img src="assets\images\banco.png" alt="">
+                        </div>
+                        <div class="div-content">
+                            <h5 class="h5-data">Saldo Atual</h5>
+                            <span class="span-data">R$ 8.653,40</span>
+                        </div>
+                    </div>
+                    <div class="sub-container margin-gap box-shadow">
+                        <div>
+                            <img src="assets\images\entrada.png" alt="">
+                        </div>
+                        <div class="div-content">
+                            <h5 class="h5-data">Entrada</h5>
+                            <span class="span-data">R$ 8.653,40</span>
+                        </div>
+                    </div>
+                    <div class="sub-container margin-gap box-shadow">
+                        <div>
+                            <img src="assets\images\saida.png" alt="">
+                        </div>
+                        <div class="div-content">
+                            <h5 class="h5-data">Saida</h5>
+                            <span class="span-data">R$ 8.653,40</span>
+                        </div>
+                    </div>
+                    <div class="sub-container margin-gap box-shadow">
+                        <div>
+                            <img src="assets\images\cofrinho.png" alt="">
+                        </div>
+                        <div class="div-content">
+                            <h5 class="h5-data">Investimento</h5>
+                            <span class="span-data">R$ 8.653,40</span>
+                        </div>
+                    </div>
+                </div>
+                <div id="data2" >
+                    <div id="desp-categ" class="margin-gap box-shadow">
+                        <h5 class="h5-data-container margin-gap">Despesas por Categoria</h5>
+                        <div id="graph">
+                            <div class="graph-represent">
+                                <img src="assets\images\graph-temp.png" alt="" id="graph-img">
+                            </div>
+                            <ul id="categorias" class="graph-represent">
+                                <li id="li1">Viagem</li>
+                                <li id="li2">Lazer</li>
+                                <li id="li3">Alimentação</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div id="cartao" class="margin-gap box-shadow">
+                        <h5 class="h5-data-container margin-gap">Cartão de crédito</h5>
+                        <div id="fatura">
+                            <div id="fatura-atual">
+                                <div>
+                                <span class="span-fat">Fatura atual</span>
+                                </div>
+                                <div>
+                                <span class="span-fat-valor">R$ 11.567,13</span>
+                                </div>
+                            </div>
+                            <div id="prox-fatura">
+                                <div>
+                                <span class="span-fat">Próxima Fatura (11/25)</span>
+                                </div>
+                                <div>
+                                <span class="span-fat-valor">R$ 4.354,67</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="bank-info">
+                                <img src="assets/images/bank1.png" href="" id="bank1" class="bank-icon bank1-content">
+                                <div class="bank1-content">
+                                    <div>
+                                        <span class="span-fat">Vencimento: 17/10/2025</span>
+                                    </div>
+                                    <div>
+                                        <span class="span-fat-valor">R$ 2.543,24</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bank-info">
+                                <img src="assets/images/bank2.png" href="" id="bank2" class="bank-icon bank2-content">
+                                <div class="bank2-content">
+                                    <div>
+                                        <span class="span-fat">Vencimento: 25/10/2025</span>
+                                    </div>
+                                    <div>
+                                        <span class="span-fat-valor">R$ 2.142,06</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bank-info">
+                                <div class="bank3-content">
+                                    <img src="assets/images/bank3.png" href="" id="bank3" class="bank-icon ">
+                                </div>
+                                <div class="bank3-content">
+                                    <div>
+                                        <span class="span-fat">Vencimento: 10/10/2025</span>
+                                    </div>
+                                    <div>
+                                        <span class="span-fat-valor">R$ 1.142,76</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="to-be-continued-content">
+                <span>
+                    Mais relatórios em breve...
+                </span>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

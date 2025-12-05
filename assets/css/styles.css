@@ -1,0 +1,299 @@
+body {
+    margin: 0px;
+    font-family: "Montserrat", sans-serif;
+    background-color: #e5eef7;
+}
+
+#top-bar {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.menu {
+    display: table-cell;
+    justify-content: start;
+    height: 50px;
+    padding: 0;
+    margin: 0;
+    
+}
+
+.box-shadow {
+    box-shadow: #848a8c 0px 1px 1px 0px;
+}
+#nav-container {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    background-color: #84BBEE;
+    box-shadow: #848a8c 2px 3px 13px 5px;
+}
+
+.nav-button {
+    background-color: transparent;
+    border: transparent;
+    font-size: 18px;
+    user-select: inherit;
+    cursor: pointer;
+    transition: background-color 0.5s ease, color 0.3s ease;
+    height: 100%;
+    padding: 0;
+    vertical-align: top;
+    align-items: center;
+    width: 150px;
+}
+
+.nav-button:hover {
+    background-color: #06558a;
+    color: lightblue
+}
+
+#profile-button {
+    background-color: transparent;
+    border: transparent;
+    align-items: center;
+    display: inline-flex;
+    text-align: end;
+    text-size-adjust: inherit;
+    font-size: 20px;
+    cursor: pointer;
+    margin-right: 15px;
+    padding: 10px;
+    border-radius: 35px;
+    transition: background-color 0.5s ease, color 0.3s ease;
+}
+
+#profile-button:hover {
+    border-radius: 40px;
+    background-color: #06558a;
+    color: lightblue
+    
+}
+
+#dashboard {
+    padding-top: 10px;
+    font-size: 25px;
+}
+
+#img_pic {
+    width: 50px;
+    border-radius: 100%;
+    margin: 10px;
+    
+}
+
+.icon {
+    width: 24px;
+    margin: 10px;
+}
+
+.ul-nav {
+    padding: 0px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.margin-gap {
+    margin-left: 15px;
+}
+
+#logo-container {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#name {
+    font-size: 30px;
+    font-weight: 900;
+    color: #5267D1;
+}
+
+#calendar-button {
+    margin-right: 15px;
+    padding: 5px 25px;
+    background-color: transparent;
+    font-size: 18px;
+    user-select: inherit;
+    cursor: pointer;
+    border-radius: 25px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    transition: background-color 0.5s ease, color 0.3s ease;
+}
+
+#calendar-button:hover {
+    background-color: #06558a;
+    color: lightblue
+}
+.gap-container-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#data-account {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+}
+.sub-container {
+    background-color: aliceblue;
+    justify-content: center;
+    display: inline-flex;
+    width: 20%;
+    border-radius: 25px;
+    height: 150px;
+    max-height: 100px;
+    align-items: center;
+    overflow: hidden;
+}
+
+.div-content {
+    margin: 0;
+    margin-left: 20px;  
+} 
+
+.h5-data {
+    margin-top: 7px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.span-data {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+h3 {
+    margin: 30px;
+    font-size: 50px
+}
+
+#data2 {
+    margin-top: 60px;
+    justify-content: space-between;
+    display: flex;
+    height: 100%;
+    margin-right: 15px;
+}
+
+.bank-icon {
+    width: 40px;
+    border-radius: 25px;
+}
+
+#desp-categ {
+    background-color: aliceblue;
+    width: 40%;
+    text-align: center;
+    border-radius: 25px;
+    height:fit-content;
+}
+
+#cartao {
+    background-color: aliceblue;
+    width: 60%;
+    border-radius: 25px;
+    padding-left:15px;
+    padding-right:15px;
+    height:fit-content;
+
+}
+
+#categorias {
+    padding:5% 5%;
+    margin: 0;
+}
+
+#categorias li {
+    padding: 5px;
+    text-align: center;
+}
+
+.h5-data-container {
+    margin-top: 20px;
+    text-align: left;
+    font-size: 28px;
+}
+
+#graph-img {
+    width: 200px;
+}
+
+.graph-represent {
+    display: inline-block;
+    vertical-align: top;
+    align-items: center;
+    margin-right: 15px;
+}
+
+#li1::marker {
+    color: #fac536;
+    font-size: 1.5em;
+}
+
+#li2::marker {
+    color: #23e7ff;
+    font-size: 1.5em;
+
+}
+
+#li3::marker {
+    color: #44394a;
+    font-size: 1.5em;
+}
+
+#graph {
+    margin: 4px;
+}
+
+#fatura {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.span-fat {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.span-fat-valor {
+    font-size: 24px;
+}
+
+.bank1-content {
+    display: inline-block;
+    vertical-align: top;
+    align-items: center;
+}
+
+.bank2-content {
+    display: inline-block;
+    vertical-align: top;
+    align-items: center;
+}
+
+.bank3-content {
+    display: inline-block;
+    vertical-align: top;
+    align-items: center;
+}
+
+.bank-info {
+    margin-top:25px;
+    margin-bottom:25px;
+}
+
+#to-be-continued-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:70px
+}
